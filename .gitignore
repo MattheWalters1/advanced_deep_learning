@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+*.swp
+.env
+.pylintrc
+myenv/
+minGPT.egg-info/
+out*/
+runs/
+logs/
+*.pt
+__pycache__/
+*.jsonl
+!small.jsonl
